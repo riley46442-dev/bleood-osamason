@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OsamaSon & bleood</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(180deg, #111 0%, #0a0a0a 100%);
+    }
+    header h1 {
+      font-size: 2.8rem;
+      font-weight: 900;
+      letter-spacing: -1px;
+      background: linear-gradient(90deg, #ff3c3c, #7b2ff7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p {
+      margin-top: 10px;
+      color: #888;
+      font-size: 1.1rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+      border-bottom: 1px solid #222;
+    }
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color .2s;
+    }
+    nav a:hover { color: #fff; }
+    .section {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 50px 20px;
+    }
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #333;
+    }
+    .section h2 span {
+      font-size: 0.9rem;
+      color: #666;
+      font-weight: 400;
+      margin-left: 10px;
+    }
+    .bio {
+      color: #bbb;
+      margin-bottom: 25px;
+      max-width: 700px;
+    }
+    .discography {
+      display: grid;
+      gap: 12px;
+      margin-top: 15px;
+    }
+    .release {
+      background: #151515;
+      border: 1px solid #252525;
+      border-radius: 8px;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .release .title { font-weight: 700; }
+    .release .date { color: #777; font-size: 0.9rem; }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 15px;
+    }
+    .tag {
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 0.85rem;
+      color: #999;
+    }
+    .links {
+      margin-top: 20px;
+      display: flex;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .links a {
+      color: #7b2ff7;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .links a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #555;
+      font-size: 0.85rem;
+      border-top: 1px solid #1a1a1a;
+    }
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      .section h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>OsamaSon & bleood</h1>
+  <p>Underground rage rap — fan site</p>
+</header>
+
+<nav>
+  <a href="#osamason">OsamaSon</a>
+  <a href="#bleood">bleood</a>
+</nav>
+
+<!-- OSA MASON -->
+<section class="section" id="osamason">
+  <h2>OsamaSon <span>Amari Middleton · Goose Creek, SC</span></h2>
+  <p class="bio">
+    American rapper, songwriter, and producer known for his "flex musix" sound —
+    dark plugg-derived 808s and melodic synths layered over rage. Signed to
+    Atlantic Records / Motion Music. Broke through in 2023 with "cts-v" and
+    "Troops."
+  </p>
+  <div class="tags">
+    <span class="tag">Rage</span>
+    <span class="tag">Plugg</span>
+    <span class="tag">Trap</span>
+    <span class="tag">Jugg</span>
+  </div>
+  <h3 style="margin-top:25px; color:#ccc;">Discography</h3>
+  <div class="discography">
+    <div class="release"><span class="title">Osama Season</span><span class="date">Jul 2023</span></div>
+    <div class="release"><span class="title">Flex Musix</span><span class="date">Dec 2023</span></div>
+    <div class="release"><span class="title">FLXTRA (deluxe)</span><span class="date">Feb 2024</span></div>
+    <div class="release"><span class="title">Jump Out</span><span class="date">Jan 2025</span></div>
+    <div class="release"><span class="title">psykotic</span><span class="date">Oct 2025</span></div>
+    <div class="release"><span class="title">nocturnal (upcoming)</span><span class="date">2027</span></div>
+  </div>
+  <div class="links">
+    <a href="https://osamason.com" target="_blank">osamason.com</a>
+    <a href="https://genius.com/artists/OsamaSon" target="_blank">Genius</a>
+    <a href="https://music.youtube.com/@osamasonk" target="_blank">YouTube</a>
+  </div>
+</section>
+
+<!-- BLOOD -->
+<section class="section" id="bleood">
+  <h2>bleood <span>Jamari Spencer-Brown · Florida</span></h2>
+  <p class="bio">
+    American rapper and producer whose sound is described as "rage rap with
+    everything turned up to 11" — vicious 808s, heavy vocal distortion, and
+    enveloping synths. Previously known as m4ri and deffici1e. On Lost Chapel
+    Records.
+  </p>
+  <div class="tags">
+    <span class="tag">Rage</span>
+    <span class="tag">Experimental</span>
+    <span class="tag">Trap</span>
+    <span class="tag">Digicore</span>
+  </div>
+  <h3 style="margin-top:25px; color:#ccc;">Discography</h3>
+  <div class="discography">
+    <div class="release"><span class="title">pain</span><span class="date">Mar 2025</span></div>
+    <div class="release"><span class="title">rascal 51</span><span class="date">Oct 2025</span></div>
+    <div class="release"><span class="title">how bleood stole Xmas</span><span class="date">Dec 2025</span></div>
+    <div class="release"><span class="title">PROTAGONIST</span><span class="date">May 2026</span></div>
+    <div class="release"><span class="title">KILL YOUR IDOLS</span><span class="date">Oct 2026</span></div>
+  </div>
+  <div class="links">
+    <a href="https://bleood.online" target="_blank">bleood.online</a>
+    <a href="https://genius.com/artists/Bleood" target="_blank">Genius</a>
+    <a href="https://music.apple.com/us/artist/bleood/1744999836" target="_blank">Apple Music</a>
+  </div>
+</section>
+
+<footer>
+  Unofficial fan site. All music belongs to the artists. Not affiliated with either.
+</footer>
+
+</body>
+</html>   
